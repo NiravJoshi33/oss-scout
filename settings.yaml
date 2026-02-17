@@ -1,0 +1,30 @@
+team:
+  - github: "NiravJoshi33"
+    overrides:
+      extra_languages: ["Rust", "Solidity"]
+      domains: ["solana", "web3", "payment-systems", "developer-tools", "testing"]
+      experience_level: "mid"
+      notes: "Lead Engineer at BlockchainHQ. Built SeedPay (BitTorrent rewards protocol), Testship (Solana Anchor testing tool), solana-test-wallets. Strong full-stack: TypeScript, React, Next.js, Node.js, FastAPI. Deep Solana ecosystem knowledge."
+
+target_repos:
+  # Solana ecosystem (your strongest fit)
+  - "solana-labs/solana"
+  - "solana-foundation/anchor"
+  - "solana-labs/solana-program-library"
+  # Developer Tooling
+  - "foundry-rs/foundry"
+  - "NomicFoundation/hardhat"
+  # Infrastructure
+  - "wevm/viem"
+  - "wagmi-dev/wagmi"
+  - "ChainSafe/web3.js"
+  # General OSS (TypeScript/Rust)
+  - "tokio-rs/tokio"
+  - "vercel/next.js"
+
+# Tuned for a quick test run
+trending_min_stars: 100
+issue_max_age_days: 30
+enrichment_top_n: 10
+scoring_batch_size: 3
+openrouter_model: "openai/gpt-oss-20b"

@@ -1,0 +1,21 @@
+team:
+  - github: "alice-dev"
+    overrides:
+      extra_languages: ["Solidity", "Vyper"]
+      domains: ["smart-contracts", "DeFi"]
+      experience_level: "senior"
+      notes: "Deep EVM knowledge"
+
+  - github: "bob-dev"
+    overrides:
+      extra_languages: ["Cairo"]
+      domains: ["frontend", "starknet"]
+
+  - github: "carol-dev"
+
+target_repos:
+  - "foundry-rs/foundry"
+  - "ethereum/go-ethereum"
+
+trending_min_stars: 100
+issue_max_age_days: 60

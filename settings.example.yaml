@@ -1,0 +1,66 @@
+# OSS Scout Configuration
+# Copy to settings.yaml and customize for your team.
+
+team:
+  - github: "alice-dev"
+    overrides:
+      extra_languages: ["Solidity", "Vyper"]
+      domains: ["smart-contracts", "DeFi", "auditing"]
+      experience_level: "senior"
+      notes: "Led audit of Uniswap v3 fork, deep EVM knowledge"
+
+  - github: "bob-dev"
+    overrides:
+      extra_languages: ["Cairo"]
+      domains: ["frontend", "starknet"]
+
+  - github: "carol-dev"
+    # No overrides: agent infers everything from GitHub activity
+
+target_repos:
+  # L1/L2 Chains
+  - "ethereum/go-ethereum"
+  - "ethereum/solidity"
+  - "solana-labs/solana"
+  - "paritytech/polkadot-sdk"
+  - "cosmos/cosmos-sdk"
+  - "aptos-labs/aptos-core"
+  - "MystenLabs/sui"
+  - "starkware-libs/cairo"
+  - "matter-labs/zksync-era"
+  - "ethereum-optimism/optimism"
+  # DeFi Protocols
+  - "Uniswap/v4-core"
+  - "aave/aave-v3-core"
+  - "compound-finance/compound-protocol"
+  # Developer Tooling
+  - "foundry-rs/foundry"
+  - "NomicFoundation/hardhat"
+  - "crytic/slither"
+  - "Consensys/mythril"
+  - "coral-xyz/anchor"
+  - "alloy-rs/alloy"
+  - "paradigmxyz/reth"
+  # Infrastructure
+  - "ipfs/kubo"
+  - "libp2p/rust-libp2p"
+  - "ChainSafe/web3.js"
+  - "ethers-io/ethers.js"
+  - "wagmi-dev/wagmi"
+  - "wevm/viem"
+  # General OSS
+  - "rust-lang/rust"
+  - "python/cpython"
+  - "nodejs/node"
+  - "tokio-rs/tokio"
+
+# Tuning parameters (all optional, shown with defaults)
+trending_min_stars: 50
+issue_max_age_days: 90
+profile_stale_days: 7
+score_stale_days: 7
+enrichment_top_n: 50
+scoring_batch_size: 5
+daemon_interval_hours: 6
+openrouter_model: "openai/gpt-4o"
+db_path: "oss_scout.db"
